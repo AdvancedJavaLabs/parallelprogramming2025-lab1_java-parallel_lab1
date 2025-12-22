@@ -19,6 +19,8 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
+    minHeapSize = "4g"
+    maxHeapSize = "8g"
 }
 
 kotlin {
